@@ -1,0 +1,3 @@
+# Core only; use Python >= 3.10. Load pretrained backbones in their own supported environments.
+numpy>=1.21
+torch>=1.12
